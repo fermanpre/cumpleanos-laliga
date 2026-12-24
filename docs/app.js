@@ -2,7 +2,7 @@
 
 var TEXTOS = {
   es: {
-    titulo: "Cumpleaños en LaLiga",
+    titulo: "La paradoja del cumpleaños en la Primera División",
     temporada: "Temporada",
     resumen_titulo: "¿Cuántos equipos de Primera tienen dos jugadores con el mismo cumpleaños?",
     explicacion: "La paradoja del cumpleaños dice que en un grupo de solo 23 personas hay más de un 50 % de probabilidad de que dos cumplan años el mismo día. Una plantilla de fútbol tiene hasta 25 dorsales (del 1 al 25). Aquí está comprobado con las plantillas reales.",
@@ -49,7 +49,7 @@ var TEXTOS = {
     ultima_plantilla: "Ver la plantilla más reciente"
   },
   en: {
-    titulo: "Birthdays in LaLiga",
+    titulo: "The birthday paradox in the Primera División",
     temporada: "Season",
     resumen_titulo: "How many Primera División teams have two players sharing a birthday?",
     explicacion: "The birthday paradox says that in a group of just 23 people there is a better than 50% chance that two share a birthday. A football squad has up to 25 shirt numbers (1 to 25). Here it is checked against real squads.",

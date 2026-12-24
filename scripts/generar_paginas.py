@@ -88,7 +88,7 @@ def cabecera_html(subnav_html):
     return (
         '<header class="cabecera-sitio">\n'
         '  <div class="interior">\n'
-        '    <a class="marca" href="index.html">🎂 ' + bi("Cumpleaños en LaLiga", "Birthdays in LaLiga")
+        '    <a class="marca" href="index.html">🎂 ' + bi("La paradoja del cumpleaños en la Primera División", "The birthday paradox in the Primera División")
         + "<small>" + bi("La paradoja del cumpleaños en el fútbol", "The birthday paradox in football") + "</small></a>\n"
         '    <div class="controles">\n'
         '      <a class="icono-autor" href="' + URL_GITHUB + '" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">' + SVG_GITHUB + "</a>\n"
@@ -153,7 +153,7 @@ def pagina_html(archivo, titulo_es, titulo_en, descripcion, subnav_html, cuerpo_
         "<title>" + titulo_es + "</title>\n"
         '<meta name="description" content="' + descripcion + '">\n'
         '<link rel="canonical" href="' + URL_BASE + archivo + '">\n'
-        '<link rel="alternate" type="application/rss+xml" title="Cumpleaños en LaLiga · Historial de cambios" href="feed.xml">\n'
+        '<link rel="alternate" type="application/rss+xml" title="La paradoja del cumpleaños en la Primera División · Historial de cambios" href="feed.xml">\n'
         '<link rel="stylesheet" href="style.css?v=' + VERSION_ACTIVOS + '">\n'
         "<script>try{var tema=localStorage.getItem('cumple-tema');if(tema==='light'||tema==='dark'){document.documentElement.setAttribute('data-theme',tema);}}catch(e){}</script>\n"
         '</head>\n<body data-titulo-es="' + titulo_es + '" data-titulo-en="' + titulo_en + '">\n'
@@ -177,7 +177,7 @@ def generar_index():
     cuerpo = '<main id="contenido" aria-live="polite"></main>\n'
     scripts = '<script src="app.js?v=' + VERSION_ACTIVOS + '"></script>\n'
     return pagina_html(
-        "index.html", "Cumpleaños en LaLiga", "Birthdays in LaLiga",
+        "index.html", "La paradoja del cumpleaños en la Primera División", "The birthday paradox in the Primera División",
         "La paradoja del cumpleaños aplicada a las plantillas de Primera División: qué jugadores de cada equipo comparten cumpleaños.",
         subnav_selector_html(), cuerpo, scripts)
 
@@ -214,8 +214,8 @@ def generar_acerca():
         'Las fuentes están en <a href="enlaces.html">Enlaces</a>. El código y el diseño del sitio tienen los derechos reservados salvo lo que indique la <a href="LICENSE">licencia</a>.',
         'Sources are listed under <a href="enlaces.html">Links</a>. The code and design of the site are all rights reserved except where the <a href="LICENSE">license</a> says otherwise.') + "</p>\n"
     cuerpo += "</div>\n</main>\n"
-    return pagina_html("acerca.html", "Acerca de · Cumpleaños en LaLiga", "About · Birthdays in LaLiga",
-                       "Qué es Cumpleaños en LaLiga y cómo se mantiene.", subnav_paginas_html("acerca.html"), cuerpo)
+    return pagina_html("acerca.html", "Acerca de · La paradoja del cumpleaños en la Primera División", "About · The birthday paradox in the Primera División",
+                       "Qué es La paradoja del cumpleaños en la Primera División y cómo se mantiene.", subnav_paginas_html("acerca.html"), cuerpo)
 
 
 def generar_autor():
@@ -232,8 +232,8 @@ def generar_autor():
     cuerpo += '<li><a href="' + URL_GITHUB + '">GitHub: @fermanpre</a></li>\n'
     cuerpo += '<li><a href="' + URL_LINKEDIN + '">LinkedIn: Fernando Manzanares Preciado</a></li>\n'
     cuerpo += '<li><a href="cerveza.html">' + bi("Invítame a una cerveza", "Buy me a beer") + "</a></li>\n</ul>\n</div>\n</main>\n"
-    return pagina_html("autor.html", "Sobre el autor · Cumpleaños en LaLiga", "About the author · Birthdays in LaLiga",
-                       "Sobre el autor de Cumpleaños en LaLiga.", subnav_paginas_html("autor.html"), cuerpo)
+    return pagina_html("autor.html", "Sobre el autor · La paradoja del cumpleaños en la Primera División", "About the author · The birthday paradox in the Primera División",
+                       "Sobre el autor de La paradoja del cumpleaños en la Primera División.", subnav_paginas_html("autor.html"), cuerpo)
 
 
 def generar_cerveza():
@@ -246,7 +246,7 @@ def generar_cerveza():
         "This site has no ads, does not sell your data and has no intention of charging for anything. I do it because I like it, and I would keep doing it even if nobody donated a cent. That said, I thought it would be nice to offer an option for anyone who wants to treat me to something.") + "</p>\n"
     cuerpo += '<p><a class="enlace-contacto-autor" href="' + URL_SPONSORS + '" target="_blank" rel="noopener">' + SVG_SPONSOR + "GitHub Sponsors</a></p>\n"
     cuerpo += "<p>" + bi("Con eso, o sin eso, gracias por pasarte por aquí.", "With that, or without it, thanks for stopping by.") + "</p>\n</div>\n</main>\n"
-    return pagina_html("cerveza.html", "Invítame a una cerveza · Cumpleaños en LaLiga", "Buy me a beer · Birthdays in LaLiga",
+    return pagina_html("cerveza.html", "Invítame a una cerveza · La paradoja del cumpleaños en la Primera División", "Buy me a beer · The birthday paradox in the Primera División",
                        "Una opción para quien quiera invitarme a una cerveza.", subnav_paginas_html("cerveza.html"), cuerpo)
 
 
@@ -287,7 +287,7 @@ def generar_enlaces():
     cuerpo += elemento_enlace(URL_GITHUB, "GitHub: @fermanpre", "GitHub: @fermanpre")
     cuerpo += elemento_enlace(URL_LINKEDIN, "LinkedIn", "LinkedIn")
     cuerpo += "</ul>\n</div>\n</main>\n"
-    return pagina_html("enlaces.html", "Enlaces · Cumpleaños en LaLiga", "Links · Birthdays in LaLiga",
+    return pagina_html("enlaces.html", "Enlaces · La paradoja del cumpleaños en la Primera División", "Links · The birthday paradox in the Primera División",
                        "Fuentes de los datos y otros sitios relacionados.", subnav_paginas_html("enlaces.html"), cuerpo)
 
 
@@ -309,7 +309,7 @@ def generar_privacidad():
         'Para cualquier duda, consulta <a href="autor.html">Sobre el autor</a> o abre una incidencia en el <a href="' + URL_REPOSITORIO + '/issues">repositorio del proyecto</a>.',
         'For any question, see <a href="autor.html">About the author</a> or open an issue in the <a href="' + URL_REPOSITORIO + '/issues">project repository</a>.') + "</p>\n"
     cuerpo += "</div>\n</main>\n"
-    return pagina_html("privacidad.html", "Privacidad y cookies · Cumpleaños en LaLiga", "Privacy and cookies · Birthdays in LaLiga",
+    return pagina_html("privacidad.html", "Privacidad y cookies · La paradoja del cumpleaños en la Primera División", "Privacy and cookies · The birthday paradox in the Primera División",
                        "Qué datos guarda esta web y cómo controlarlos.", subnav_paginas_html("privacidad.html"), cuerpo)
 
 
@@ -333,7 +333,7 @@ def generar_changelog():
                    + fecha_legible(cambio["fecha"]) + "</time><h3>" + bi(cambio["titulo_es"], cambio["titulo_en"])
                    + "</h3><p>" + bi(cambio["texto_es"], cambio["texto_en"]) + "</p></article>\n")
     cuerpo += "</section>\n</main>\n"
-    return pagina_html("changelog.html", "Historial de cambios · Cumpleaños en LaLiga", "Change log · Birthdays in LaLiga",
+    return pagina_html("changelog.html", "Historial de cambios · La paradoja del cumpleaños en la Primera División", "Change log · The birthday paradox in the Primera División",
                        "Historial de cambios del sitio.", subnav_paginas_html("changelog.html"), cuerpo)
 
 
@@ -354,9 +354,9 @@ def generar_feed():
             "      <description>" + escapar_xml(cambio["texto_es"]) + "</description>\n    </item>\n")
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n'
-        "    <title>Cumpleaños en LaLiga · Historial de cambios</title>\n"
+        "    <title>La paradoja del cumpleaños en la Primera División · Historial de cambios</title>\n"
         "    <link>" + URL_BASE + "changelog.html</link>\n"
-        "    <description>Cambios del sitio Cumpleaños en LaLiga.</description>\n"
+        "    <description>Cambios del sitio La paradoja del cumpleaños en la Primera División.</description>\n"
         "    <language>es</language>\n" + "".join(items) + "  </channel>\n</rss>\n")
 
 

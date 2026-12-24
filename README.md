@@ -1,4 +1,4 @@
-# Cumpleaños en LaLiga
+# La paradoja del cumpleaños en la Primera División
 
 La paradoja del cumpleaños aplicada a las plantillas de Primera División (dorsales del 1 al 25): qué jugadores de cada equipo comparten cumpleaños y cuántos equipos tienen coincidencias. Cinco temporadas, de la 2022/23 a la 2026/27 (plantilla al cierre del mercado de verano).
 
