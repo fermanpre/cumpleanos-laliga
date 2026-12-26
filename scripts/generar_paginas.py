@@ -162,6 +162,7 @@ def pagina_html(archivo, titulo_es, titulo_en, descripcion, subnav_html, cuerpo_
         + pie_html()
         + '<script src="comun.js?v=' + VERSION_ACTIVOS + '"></script>\n'
         + scripts_extra
+        + '<script data-goatcounter="https://fermanpre.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
         + "</body>\n</html>\n"
     )
 
@@ -297,8 +298,8 @@ def generar_privacidad():
         "Qué datos guarda esta web y cómo puedes controlarlos.", "What data this site stores and how you can control it.")
     cuerpo += '<div class="prosa">\n'
     cuerpo += "<h2>" + bi("Qué datos recoge", "What data it collects") + "</h2>\n<p>" + bi(
-        "Es un proyecto personal sin cuentas, formularios ni publicidad. La web no te pide ni guarda datos personales, y no usa herramientas de analítica ni cookies.",
-        "It is a personal project with no accounts, forms or ads. The site does not ask for or store personal data, and uses no analytics tools or cookies.") + "</p>\n"
+        "Es un proyecto personal sin cuentas, formularios ni publicidad. La web no te pide datos personales ni usa cookies. Para contar las visitas usa <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, un contador que no guarda cookies ni identificadores en tu navegador: registra la página vista, la web desde la que llegas y datos generales como el navegador, el sistema, el idioma, el tamaño de pantalla y el país.",
+        "It is a personal project with no accounts, forms or ads. The site does not ask for personal data and uses no cookies. To count visits it uses <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>, a counter that stores no cookies or identifiers in your browser: it records the page viewed, the site you came from and general data such as browser, system, language, screen size and country.") + "</p>\n"
     cuerpo += "<h2>" + bi("Almacenamiento en tu navegador", "Storage in your browser") + "</h2>\n<p>" + bi(
         "La web guarda en tu navegador, sin enviarlas a nadie, dos preferencias: el tema claro, oscuro o automático (<code>cumple-tema</code>) y el idioma (<code>idioma</code>). Son necesarias para el funcionamiento de la página y no requieren consentimiento. Puedes borrarlas desde los ajustes de tu navegador.",
         "The site stores two preferences in your browser, without sending them anywhere: the light, dark or automatic theme (<code>cumple-tema</code>) and the language (<code>idioma</code>). They are needed for the page to work and do not require consent. You can delete them from your browser settings.") + "</p>\n"
